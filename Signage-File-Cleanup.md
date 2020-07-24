@@ -1,6 +1,6 @@
 # Removing Files
 
-The bulk of signage files that take disk space are located in the `/var/www/signage/shared/public/uploads` in the `slide` and `tmp` directory containing images and videos.
+The bulk of signage files that take up disk space are located in the `/var/www/signage/shared/public/uploads` in the `slide` and `tmp` directory containing images and videos.
 
 ## Find All Files
 
